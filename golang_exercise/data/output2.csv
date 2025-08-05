@@ -1,0 +1,10 @@
+1,city=Seattle,device=Android,email=carol@demo.net,ip=10.248.195.31,name=Carol,click=2,download=3,login=2,purchase=2,signup=1,view=1
+2,city=Seattle,device=Desktop,email=eve@example.com,ip=211.221.128.87,name=Eve,click=3,download=5,login=1,purchase=3,view=4
+3,city=Chicago,device=iPhone,email=bob@demo.net,ip=208.22.233.225,name=Bob,download=1,login=3,purchase=1,signup=2,view=2
+4,city=New York,device=iPhone,email=dave@demo.net,ip=37.71.133.157,name=Dave,click=3,login=1,signup=1,view=3
+5,city=New York,device=iPhone,email=bob@example.com,ip=59.140.243.34,name=Bob,click=1,download=2,login=1,purchase=1,signup=2,view=2
+6,city=New York,device=iPhone,email=eve@demo.net,ip=194.23.163.38,name=Eve,click=2,download=3,login=4,purchase=1,signup=3,view=3
+7,city=Boston,device=Tablet,email=eve@test.org,ip=17.145.67.187,name=Eve,click=3,download=1,login=1,purchase=4,signup=2,view=2
+8,city=Seattle,device=Tablet,email=dave@demo.net,ip=216.38.196.167,name=Dave,click=2,download=1,purchase=1,view=1
+9,city=Chicago,device=Desktop,email=alice@test.org,ip=64.95.135.169,name=Alice,click=1,download=3,login=1,purchase=1,view=2
+10,city=Boston,device=Desktop,email=alice@demo.net,ip=190.228.132.86,name=Alice,click=1,download=3,login=4,purchase=1,signup=1,view=1
